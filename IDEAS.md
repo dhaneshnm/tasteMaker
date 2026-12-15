@@ -5,7 +5,12 @@ intake fields (evidence, success signal, lane) happen at promotion to
 `specs/NNNN-slug/story.md`.
 
 **Not for:** outreach/research logistics (gallery-run protocol, named R3 targets). Those
-feed BET.md's conversation threshold — track in `user-research/`, never as queue rows.
+live in `user-research/`, never as queue rows.
+
+**2026-12-15 — hobby project now (`decisions/0027`).** Not pursued commercially; `BET.md`
+is closed. Entries below were written under the bet: their mentions of `BET.md`, the
+Phase 3 gate, thresholds and paid/premium demand are history, not live gates. Monetization
+ideas do not enter this queue.
 
 ## How to use
 
@@ -17,7 +22,7 @@ feed BET.md's conversation threshold — track in `user-research/`, never as que
   flow step 1 → move the entry to Promoted with its spec number.
 - **Bucket tag** = Proven / Better / New (CLAUDE.md build order). `—` until triage
   assigns one; unassigned = triage TODO, not a fourth lane. One New slot total — the
-  slot is named in `BET.md` at the Phase 3 gate, not here.
+  slot is named in a `decisions/` entry, not here.
 
 ## Inbox
 

@@ -141,6 +141,9 @@ inside it: blurbs formatted like promo newsletters (links/emoji top and bottom) 
 editorial voice.
 
 ## Monetization note — the Patron (from positive reviews)
+**2026-12-15: no premium is planned.** Tondo is a hobby project, not pursued commercially
+(`decisions/0027`). This note stays as category evidence only.
+
 The willing payer in this category pays to SUPPORT, not to unlock: "The upgrade… is very
 affordable and worth it to support the app." Related evidence: users tolerate — even like —
 a tasteful related-product mention at the end of a blurb ("feels like the app is made by
@@ -158,7 +161,8 @@ paying to *unlock capability* is Priya (persona 7), and she is epsilon-evidenced
    artists they'd never heard of — curate for discovery, not greatest hits.
 3. Personas 4–5 are the strongest evidenced New-slot candidates — decide at Phase 3 gate.
 4. DailyArt's negative reviews are ~monetization self-inflicted wounds; our free-at-launch
-   baseline sidesteps all of them. Keep it that way until premium is a real spec.
+   baseline sidesteps all of them. Keep it that way — premium is no longer planned
+   (`decisions/0027`).
 5. (0002) The Phase 3 New-slot decision is now a named three-way contest: Priya (coached
    looking, epsilon evidence, contested positioning), Tomás (reference/browse + zoom, the
    loudest expressed asks), Zoe (personalization). Before the gate, check the Curator/

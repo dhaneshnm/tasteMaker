@@ -4,6 +4,10 @@ Demand and validation research for Tondo. Numbered like `specs/` and `decisions/
 These are research documents — they carry evidence, not decisions. Direction changes
 they trigger get their own `decisions/` entry.
 
+**2026-12-15:** Tondo is a hobby project now, not pursued commercially (`decisions/0027`).
+The reports stay as reference. Their willingness-to-pay, demand-sizing and `BET.md`
+threshold framing is history — nothing here feeds a bet any more.
+
 | # | Report | Date | One line |
 |---|---|---|---|
 | 0001 | [comment-mining-validation](0001-comment-mining-validation.md) | 2026-08-14 | YouTube comment mining, 2,667 comments: job confirmed, zero interactive asks, WTP tiny — latent-demand bet |

@@ -1,5 +1,23 @@
 # BET.md — Tondo (Month 1, Aug–Sep 2026)
 
+**Status: CLOSED 2026-12-15 — see `decisions/0027-the-bet-closes-the-doors-stay-open.md`.**
+Tondo is no longer pursued commercially. It stays live as a hobby project. Nothing below
+gates any work; this file is a historical record and is not edited further.
+
+## Closing record — 2026-12-15
+- The Sep 30, 2026 kill review was **never written**. The prediction at the bottom of
+  this file is unread — not confirmed, not falsified.
+- Last scoreboard on record: live **yes** (1.2, released 2026-09-16); keywords **0 of 3**
+  (pre-release baseline 2026-09-15, not re-run); posts **0 of 4** (Aug 31, none logged
+  since); conversations **0 of 5** as recorded Aug 31 (`user-research/0009` later graded
+  3 clean + 1 borderline); installs **never recorded**.
+- The "New" differentiator slot was never named here. If one is ever picked, it is named
+  in a `decisions/` entry.
+
+---
+
+Everything below is as it stood before closing.
+
 **Status: COMPLETE — committed 2026-08-03. Feature commits unblocked (R2).**
 **Extended once — see `decisions/0020-the-kill-review-moves-to-september.md`.**
 

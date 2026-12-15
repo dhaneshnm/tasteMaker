@@ -1,8 +1,11 @@
 # Tondo — CLAUDE.md
 
-Month 1 (Aug 2026) of a 12-month one-app-per-month experiment. iOS daily-art category.
-Fork B: **practice vehicle, not a revenue bet.** Kill review **Aug 31, 2026**, against the
-numeric thresholds in `BET.md` — never against felt traction.
+**Status (2026-12-15): hobby project.** Not pursued commercially. Kept running for
+amusement; no revenue expected (`decisions/0027`). The bet is closed — no kill review, no
+thresholds, no traction scoreboard. `BET.md` is a historical record.
+
+Origin: Month 1 (Aug 2026) of a 12-month one-app-per-month experiment, iOS daily-art
+category, Fork B (practice vehicle, not a revenue bet).
 
 ## Settled category facts — do not re-derive, do not reopen mid-build
 - Category revenue plausibly < $500K/yr; willingness to pay ≈ zero (~5¢/lifetime install for leader).
@@ -13,14 +16,15 @@ numeric thresholds in `BET.md` — never against felt traction.
 
 ## Build order — Proven / Better / New
 Ship the Proven baseline first, then execution quality, then exactly **one** "New"
-differentiator — named in `BET.md` before Phase 3 starts. Never invented mid-build.
+differentiator — named in a `decisions/` entry before Phase 3 starts (`BET.md` is closed).
+Never invented mid-build.
 
 Proven baseline:
 1. One artwork per day, curated, short **hand-written** editorial blurb.
 2. Daily push notification — the habit driver.
 3. Browsable archive of past days.
 4. Favorites / personal collection.
-5. Free at launch. No billing now (premium unlock is a later-phase decision, floor ~$30/yr).
+5. Free. No billing, no premium unlock, no ads — not a commercial product (`decisions/0027`).
 
 Content pipeline: CC0 museum APIs → curated queue → daily publish job (Solid Queue).
 **BANNED: AI-generated artwork descriptions.** Editorial text is written by the user.
@@ -64,6 +68,7 @@ Size stories to lane: each shippable in ≤ 2 days. WIP = 1 means one story in f
   speculative scaffolding or abstractions the current phase doesn't need, name it out loud
   and push back.
 - A second "New" differentiator. One slot.
+- Billing, premium unlock, ads, or any other monetization (`decisions/0027`).
 - Native SwiftUI rewrite, React, node build chain, SPA.
 
 ## Stack — non-negotiable; deviation needs a one-line reason committed to `decisions/`
@@ -79,35 +84,37 @@ Size stories to lane: each shippable in ≤ 2 days. WIP = 1 means one story in f
 - Rails 8 built-in auth generator if accounts become necessary. Device-local favorites vs
   accounts = spec decision with evidence, not assumption.
 - Active Storage on local disk for cached artwork images.
-- Parked, do not build: StoreKit/IAP for premium unlock inside the Hotwire Native shell.
+- Dropped, do not build: StoreKit/IAP for premium unlock inside the Hotwire Native shell
+  (`decisions/0027`).
 
 ## Operating rules — operative, not advisory
 - **R1 Forcing function.** No artifact without its enforcement in the same unit of work
   (tests → CI runs them; rule → check; posting plan → public log).
-- **R2 Bet before commit.** `BET.md` complete and committed before any feature commit.
-  Missing or blank fields → stop and say so. No "small commit" exceptions.
+- **R2 Bet before commit.** Retired 2026-12-15 — the bet is closed (`decisions/0027`).
+  `BET.md` gates nothing.
 - **R4 Written fingerprints.** Direction-level decisions (features, pricing, kill/ship,
   stack deviations) → short position + falsifiable, time-bound prediction in `decisions/`.
 - **R5 WIP limit 1.** One thing in Building. Branch dark > 2 weeks → merge, kill with a
   note, or written bet. Hidden WIP = automatic flag.
-- **R7 Adversarial on progress claims.** Commits, migrations, green suites = input metrics.
-  Progress = published posts, ranked keywords, initiated user conversations, installs.
-  Progress claim → ask for the receipt.
+- **R7 Receipts on claims.** "Shipped", "deployed", "live" → ask for the receipt (URL,
+  commit, observed response). Built ≠ deployed. The traction scoreboard (posts, keywords,
+  conversations, installs) retired with the bet (`decisions/0027`) — do not score against it.
 - **R8 Communication contract.** Terse in, production-ready out. Scannable structure
   (headers, short sections, plain words) is an accessibility requirement (dyslexia, ADHD),
   not decoration. Acknowledge corrections plainly, no over-apology. Read existing written
   context instead of asking for re-explanation.
 - **R9 Delegated trust on strengths.** Architecture, patterns, build execution get review,
-  not supervision. No manufactured pushback. Spend the challenge budget on scope drift,
-  kill discipline, and whether the user talked to users this week.
+  not supervision. No manufactured pushback. Spend the challenge budget on scope drift
+  and infrastructure for later. (Kill discipline and the weekly user-contact check retired
+  with the bet — `decisions/0027`.)
 
 ## Session-start gates — state failures in first message, then proceed
-1. `BET.md` complete and committed? No → no feature work this session.
-2. Inside month boundary? Kill review Aug 31, 2026.
+1. ~~`BET.md` complete and committed?~~ Retired 2026-12-15 (`decisions/0027`).
+2. ~~Inside month boundary? Kill review.~~ Retired 2026-12-15 (`decisions/0027`).
 3. WIP = 1?
 4. Anything in flight without a spec in `specs/`? `IDEAS.md` Inbox stale (> 1 week untriaged)?
-5. `SHIPLOG.md` current? A week with shipped code and zero initiated user contact →
-   name it as builder's gravity.
+5. `SHIPLOG.md` current? (The "zero user contact = builder's gravity" call-out is retired —
+   `decisions/0027`.)
 6. Before first external user: backups + logged restore test, secrets in Rails
    credentials / Kamal secrets, error tracking + analytics wired, accurate App Store
    privacy labels.

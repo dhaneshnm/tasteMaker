@@ -5,6 +5,11 @@ matters. Works come from the [Minneapolis Institute of
 Art](https://collections.artsmia.org); the notes are written by hand, never
 generated.
 
+**Status:** a hobby project. Live at [dailytondo.com](https://dailytondo.com) and on the
+[App Store](https://apps.apple.com/us/app/tondo-daily-art/id6802067416), free, kept running
+for the fun of it. Not pursued commercially — no billing, no ads, no revenue goal
+(`decisions/0027`).
+
 - `/` — **Artwork of the Day.** The front door: one painting, one note, one date.
 - `/feed` — the original infinite-scroll gallery, one quiet link away.
 - `/admin/daily_picks` — the curator's queue (HTTP basic auth).
